@@ -6,3 +6,7 @@ Attribution and composition is as follows :
 3D - Matteo Delenda      - a few "fully-EM" cases in 3D       
   
 The python files are all in principle (let us know!) plug-and-play, and the simulation tunable with the parameters nicely (we hope!) available at the end.
+
+https://github.com/PhyExplorer
+https://github.com/ClementPerrochaud
+https://github.com/matteo-delenda
