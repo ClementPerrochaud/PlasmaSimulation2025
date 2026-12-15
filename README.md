@@ -8,5 +8,12 @@ Attribution and composition is as follows :
 The python files are all in principle (let us know!) plug-and-play, and the simulation tunable with the parameters nicely (we hope!) available at the end.
 
 https://github.com/PhyExplorer
+https://youtu.be/ZbERowRGFHA?si=DnSRXyWG7EWyfYXYhttps://youtu.be/ZbERowRGFHA?si=DnSRXyWG7EWyfYXY
+https://youtu.be/WlWfcvjKAcI?si=MNvRwt11Cj6QeF69
+https://youtu.be/f1-xYvvruDI?si=nS9xzHAH1O1rBdOq
+
 https://github.com/ClementPerrochaud
+https://youtu.be/Y0DSUFcGVdc?si=9sK3JeTqW0LyWn3K
+https://youtu.be/fs-_xfh5qOk?si=5p9dwUy6GMhnavhy
+
 https://github.com/matteo-delenda
